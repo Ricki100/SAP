@@ -102,6 +102,36 @@ form), say so.
   task `sapc-daily-performance-report` (read-only; app must be open).
   Change its prompt there when the report format changes.
 
+## Social content (Facebook)
+
+- **Pilot brand: SAPC.** Other brands follow once the system is approved.
+- **Platform:** Facebook only (for now). **4 posts a week**, Monday–Friday,
+  skipping a different weekday each week (week 1 skips Mon, week 2 Tue, …).
+- **Always 2 months ahead.** Each week, top the calendar up so it runs at
+  least 8 weeks into the future.
+- **Weekly mix:** 1 guide/article share · 1 practical tip · 1 Ofsted/
+  regulation news · 1 service/offer (readiness call, mock inspections,
+  audits, mentoring, monitoring…). Add seasonal posts on holidays.
+- **Each post:** header + subheader (on the graphic) + caption with link and
+  3 hashtags. Links use
+  `?utm_source=facebook&utm_medium=social&utm_campaign=sapc_organic`.
+  News posts only use facts from our own articles or official sources, with
+  dates; flag anything that may be out of date before it's scheduled.
+- **Where things live:**
+  - Copy: `social/sapc/<period>-facebook.md` (gitignored, never deployed).
+  - Calendar: Todoist project **SAPC Social** (one task per post, labels
+    guide/tip/news/service/seasonal, `needs-visual` until the Canva design
+    exists).
+  - Key visuals: Canva, brand kit "Supported Accomodation"
+    (`kAHJid0lA1A`), style reference design "SAP" (`DAHJiXxfP_E`),
+    portrait 1080×1350. The user edits in Canva.
+  - Scheduling: **Buffer**. I load posts as drafts; the user approves and
+    schedules. Never publish directly.
+- **Reels/short video:** only on request, edited from an approved Canva key
+  visual (Canva video or Magnific).
+- Image generation: Canva or Magnific. No Pinterest or ChatGPT connector
+  exists; for inspiration, browse Pinterest in the built-in browser.
+
 ## Commits
 
 - Clear, descriptive messages in the style of the existing history

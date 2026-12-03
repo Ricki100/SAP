@@ -2,3 +2,6 @@
 *.zip
 
 images/guides/_incoming/
+
+# Social content drafts (not part of the website)
+social/
