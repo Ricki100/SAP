@@ -98,6 +98,9 @@ form), say so.
   queries/pages), then behaviour (Clarity rage/dead clicks, quick backs) and
   ad spend/CPL.
 - Search Console data lags about 2–3 days; say which dates each figure covers.
+- **Runs automatically every day at about 07:30** as the desktop scheduled
+  task `sapc-daily-performance-report` (read-only; app must be open).
+  Change its prompt there when the report format changes.
 
 ## Commits
 
@@ -114,5 +117,4 @@ form), say so.
   - Which root `.html` vs folder copy is canonical, and should one set be
     retired? (Titles already differ between `about-us.html` and
     `about-us/index.html`.)
-  - Should the daily report run automatically on a schedule?
   - Brand voice details: tone, words to prefer/avoid, CTA wording.
