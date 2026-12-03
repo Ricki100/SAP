@@ -126,7 +126,13 @@ form), say so.
     (`kAHJid0lA1A`), style reference design "SAP" (`DAHJiXxfP_E`),
     portrait 1080×1350. The user edits in Canva.
   - Scheduling: **Buffer**. I load posts as drafts; the user approves and
-    schedules. Never publish directly.
+    schedules. Never publish directly. Buffer org "My Organization"
+    (`6a0b2eab40f2478918bf6486`), timezone Africa/Harare. Free-plan limits
+    as of 3 Dec 2026: 3 channels, 10 scheduled posts. SAPC channels: Facebook
+    Page, LinkedIn page, Instagram `sapc_uk` (all showed as disconnected
+    on 3 Dec 2026).
+  - Multiple brands: keep them all in this one Buffer organisation (one
+    connector sees every channel) rather than separate Buffer accounts.
 - **Reels/short video:** only on request, edited from an approved Canva key
   visual (Canva video or Magnific).
 - Image generation: Canva or Magnific. No Pinterest or ChatGPT connector
