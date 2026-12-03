@@ -124,7 +124,10 @@ form), say so.
     exists).
   - Key visuals: Canva, brand kit "Supported Accomodation"
     (`kAHJid0lA1A`), style reference design "SAP" (`DAHJiXxfP_E`),
-    portrait 1080×1350. The user edits in Canva.
+    portrait 1080×1350. **The user designs the key visual templates
+    themselves**; I don't generate them with Canva AI. I then reuse the
+    user's template for each post by copying it and changing the
+    header/subheader text, then export it for the Buffer draft.
   - Scheduling: **Buffer**. I load posts as drafts; the user approves and
     schedules. Never publish directly. Buffer org "My Organization"
     (`6a0b2eab40f2478918bf6486`), timezone Africa/Harare. Free-plan limits
