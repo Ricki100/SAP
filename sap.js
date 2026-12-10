@@ -879,7 +879,7 @@ function renderSharedFooter() {
           </div>
         </div>
         <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
-          <span style="font:400 11px/1 'Manrope',sans-serif;letter-spacing:0.1em;text-transform:uppercase;color:#475569;">(c) ${new Date().getFullYear()} Supported Accommodation Providers Consultancy. All rights reserved.</span>
+          <span style="font:400 11px/1 'Manrope',sans-serif;letter-spacing:0.1em;text-transform:uppercase;color:#475569;">(c) ${new Date().getFullYear()} Supported Accommodation Providers Consultancy. All rights reserved. &middot; Website by <a href="https://www.tiktok.com/@rickichitagu" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Ricardo Chitagu</a></span>
           <div style="display:flex;gap:24px;flex-wrap:wrap;">
             <a href="/privacy-policy/" style="font:400 11px/1 'Manrope',sans-serif;letter-spacing:0.1em;text-transform:uppercase;color:#64748b;text-decoration:none;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#64748b'">Privacy Policy</a>
             <a href="#" style="font:400 11px/1 'Manrope',sans-serif;letter-spacing:0.1em;text-transform:uppercase;color:#64748b;text-decoration:none;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#64748b'">Terms &amp; Conditions</a>
